@@ -10,7 +10,21 @@
     ],
     "batman": [
       "bm-bb-2"
-    ]
+    ],
+    "images": {
+      "spiderman": {
+        "src": "/images/spiderman-three.webp",
+        "alt": "Three Spider-Men crouched on a scaffold at night",
+        "position": "50% 35%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
+      "batman": {
+        "src": "/images/batman-begins.png",
+        "alt": "Batman in silhouette against a stormy amber sky",
+        "position": "84% 45%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "02",
@@ -76,7 +90,21 @@
     ],
     "batman": [
       "bm-tdk-3"
-    ]
+    ],
+    "images": {
+      "spiderman": {
+        "src": "/images/spiderman-city.webp",
+        "alt": "Spider-Man crouching high above a night city",
+        "position": "50% 30%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
+      "batman": {
+        "src": "/images/batman-villains.webp",
+        "alt": "Collage of the trilogy villains with the Joker at the centre",
+        "position": "50% 25%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "07",

@@ -68,10 +68,11 @@ export class AshDissolve {
     this.off.width = w; this.off.height = hgt;
     const o = this.octx;
     o.clearRect(0, 0, w, hgt);
-    // object-fit: cover crop
+    // object-fit: cover crop, honouring object-position (percentages)
     const s = Math.max(w / img.naturalWidth, hgt / img.naturalHeight);
     const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
-    try { o.drawImage(img, (w - dw) / 2, (hgt - dh) / 2, dw, dh); } catch { return; }
+    const [px, py] = (getComputedStyle(img).objectPosition || '50% 50%').split(' ').map((v) => (v.endsWith('%') ? parseFloat(v) / 100 : 0.5));
+    try { o.drawImage(img, (w - dw) * px, (hgt - dh) * py, dw, dh); } catch { return; }
     let data;
     try { data = o.getImageData(0, 0, w, hgt).data; } catch { return; } // cross-origin image: skip ash
     const quota = Math.min(Math.round(budget * quality), MAX - this.n);
