@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "TWO PATHS — Power & Fear",
+    "skip": "Skip to content"
+  },
+  "preloader": {
+    "text": "INITIALIZING TWO PATHS…",
+    "steps": ["LOADING TYPE", "BUILDING CITY", "SPINNING WEB", "CALIBRATING SEARCHLIGHT", "COMPILING SHADERS", "ONLINE"]
+  },
+  "hud": {
+    "brand": "PARKER / WAYNE",
+    "nav": [
+      { "label": "CHAPTERS", "target": "#chapter-01" },
+      { "label": "ARCHIVE", "target": "#archive" }
+    ],
+    "engage": { "label": "ENGAGE ↗", "target": "#finder" },
+    "sceneLabel": { "spidey": "WEB LINK — LIVE", "bat": "CASE FILE — ARCHIVED" },
+    "readout": { "spidey": ["SPIDER-SENSE", 98.4, "%"], "bat": ["FEAR INDEX", 7.15, ""] },
+    "diagnostic": { "spidey": "K.A.R.E.N. // DIAGNOSTIC", "bat": "ALFRED // PLAYBACK" },
+    "seq": { "prefix": "SEQ", "total": 169 },
+    "scroll": "SCROLL ↓",
+    "locating": "LOCATING…",
+    "navLabel": "Primary"
+  },
+  "hero": {
+    "pill": "TWO PATHS // ONE LESSON // ONLINE",
+    "line1": "Power or Fear.",
+    "line2": "Which one made you?",
+    "body": "One was bitten. One fell into a well. Both chose what to do with it.",
+    "left": { "kicker": "PATH 01", "name": "POWER", "caption": "Queens, New York — sunset" },
+    "right": { "kicker": "PATH 02", "name": "FEAR", "caption": "Gotham City — 02:14, rain" }
+  },
+  "chapter": {
+    "word": "Chapter",
+    "moods": { "A": "DARK HERO", "B": "ATMOSPHERE", "C": "LIGHT DISSOLVE" },
+    "sides": { "spiderman": "SPIDER-MAN", "batman": "BATMAN" },
+    "filmQuote": "FILM QUOTE",
+    "lessonKicker": "THE LESSON",
+    "feedLabel": "Conversation"
+  },
+  "interlude": {
+    "kicker": "INTERLUDE // THE GIRL",
+    "lines": [
+      "They could catch a falling train and stop a madman.",
+      "But they couldn't keep the girl.",
+      "Not because they weren't strong enough,",
+      "but because they chose to protect her from the truth",
+      "instead of standing beside her in it.",
+      "Peter lost her and kept swinging.",
+      "Bruce lost her and climbed out of the pit.",
+      "Losing her didn't end either of them.",
+      "It showed them who they really were."
+    ]
+  },
+  "finder": {
+    "pill": "ENGAGE // SELECT SIGNAL",
+    "line1": "What are you",
+    "line2": "going through?",
+    "body": "Pick the one that sounds like today. We'll take you to the conversation that answers it.",
+    "options": [
+      { "label": "I failed", "chapter": "01" },
+      { "label": "I'm carrying too much", "chapter": "02" },
+      { "label": "I'm pretending I'm fine", "chapter": "03" },
+      { "label": "I lost someone I love", "chapter": "04" },
+      { "label": "I need someone to believe in me", "chapter": "05" },
+      { "label": "Someone hurt me", "chapter": "06" },
+      { "label": "I don't know who I am", "chapter": "07" },
+      { "label": "I forgot to live", "chapter": "08" }
+    ]
+  },
+  "archive": {
+    "pill": "ARCHIVE // EVERY CONVERSATION",
+    "line1": "The complete",
+    "line2": "case files.",
+    "filters": { "legend": "Show", "all": "All", "spiderman": "Spider-Man", "batman": "Batman" },
+    "filmLabel": "Film",
+    "allFilms": "All films",
+    "searchLabel": "Search any line",
+    "searchPlaceholder": "e.g. get back up",
+    "count": "{n} of {total} files",
+    "empty": "No case files match. Try another word.",
+    "chapterTag": "CH {id}",
+    "columns": { "spiderman": "SPIDER-MAN", "batman": "BRUCE WAYNE & ALFRED" }
+  },
+  "epilogue": {
+    "kicker": "END OF COLLECTION // THE END",
+    "spiderman": [
+      { "speaker": "PETER PARKER", "text": "The boy who became a hero." },
+      { "speaker": "MILES MORALES", "text": "The boy who created his own identity." },
+      { "speaker": "TONY STARK", "text": "The mentor who believed in Peter." },
+      { "speaker": "UNCLE BEN", "text": "The lesson that stayed with him." },
+      { "speaker": "AUNT MAY", "text": "The love that shaped him." }
+    ],
+    "batman": [
+      { "speaker": "BRUCE WAYNE", "text": "The man who became Batman." },
+      { "speaker": "ALFRED PENNYWORTH", "text": "The man who never stopped believing in Bruce Wayne." }
+    ],
+    "final": {
+      "speaker": "ALFRED-STYLE LESSON FROM SPIDER-MAN'S WORLD",
+      "text": "No matter how many times life knocks you down, you choose whether to get back up."
+    }
+  },
+  "footer": {
+    "quotes": [
+      { "hero": "spiderman", "label": "FILM QUOTE", "text": "With great power comes great responsibility.", "source": "Uncle Ben — Spider-Man (2002)" },
+      { "hero": "batman", "label": "FILM QUOTE", "text": "Why do we fall? So that we can learn to pick ourselves up.", "source": "Batman Begins (2005)" }
+    ],
+    "disclaimer": [
+      "Fan tribute. Not affiliated with Marvel, Sony, DC or Warner Bros.",
+      "Conversations are inspired by the films. Characters belong to their owners."
+    ],
+    "top": "BACK TO TOP ↑",
+    "credit": "Every visual on this page is generated in code."
+  }
+}

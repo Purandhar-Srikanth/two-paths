@@ -1,0 +1,108 @@
+[
+  {
+    "id": "01",
+    "number": 1,
+    "title": "THE FALL",
+    "scene": "A",
+    "lesson": "Falling isn't the end of the story. Staying down is.",
+    "spiderman": [
+      "sm-34"
+    ],
+    "batman": [
+      "bm-bb-2"
+    ]
+  },
+  {
+    "id": "02",
+    "number": 2,
+    "title": "THE WEIGHT",
+    "scene": "B",
+    "lesson": "They lost someone, and decided the pain would mean something.",
+    "spiderman": [
+      "sm-1"
+    ],
+    "batman": [
+      "bm-bb-5"
+    ]
+  },
+  {
+    "id": "03",
+    "number": 3,
+    "title": "PRETENDING I'M FINE",
+    "scene": "A",
+    "lesson": "The people who love you can see through 'I'm fine.'",
+    "spiderman": [
+      "sm-3"
+    ],
+    "batman": [
+      "bm-tdkr-1"
+    ]
+  },
+  {
+    "id": "04",
+    "number": 4,
+    "title": "THE GIRL",
+    "scene": "C",
+    "lesson": "Love doesn't need a hero. It needs you to show up as yourself.",
+    "spiderman": [
+      "sm-16",
+      "sm-9"
+    ],
+    "batman": [
+      "bm-tdk-5"
+    ]
+  },
+  {
+    "id": "05",
+    "number": 5,
+    "title": "THE MENTOR",
+    "scene": "B",
+    "lesson": "A real mentor tells you the truth, even when it costs them you.",
+    "spiderman": [
+      "sm-18"
+    ],
+    "batman": [
+      "bm-tdkr-5"
+    ]
+  },
+  {
+    "id": "06",
+    "number": 6,
+    "title": "THE ENEMY",
+    "scene": "A",
+    "lesson": "You don't have to understand someone to move on from them.",
+    "spiderman": [
+      "sm-25"
+    ],
+    "batman": [
+      "bm-tdk-3"
+    ]
+  },
+  {
+    "id": "07",
+    "number": 7,
+    "title": "WITHOUT THE MASK",
+    "scene": "B",
+    "lesson": "The suit was never the hero.",
+    "spiderman": [
+      "sm-20"
+    ],
+    "batman": [
+      "bm-tdk-1"
+    ]
+  },
+  {
+    "id": "08",
+    "number": 8,
+    "title": "FIND A WAY TO LIVE",
+    "scene": "C",
+    "lesson": "Being a hero doesn't mean giving up your own life.",
+    "spiderman": [
+      "sm-38"
+    ],
+    "batman": [
+      "bm-tdkr-4",
+      "bm-tdkr-6"
+    ]
+  }
+]

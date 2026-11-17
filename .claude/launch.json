@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "two-paths",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173", "--strictPort"],
+      "cwd": "C:\\Users\\srika\\Desktop\\Spidey Batt",
+      "port": 5173
+    }
+  ]
+}

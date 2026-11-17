@@ -1,0 +1,73 @@
+/* Design tokens — TWO PATHS */
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #E23636; }
+@property --accent-ink { syntax: '<color>'; inherits: true; initial-value: #E23636; }
+@property --text { syntax: '<color>'; inherits: true; initial-value: #F2F2F2; }
+@property --muted { syntax: '<color>'; inherits: true; initial-value: rgba(242, 242, 242, .55); }
+@property --glass { syntax: '<color>'; inherits: true; initial-value: rgba(255, 255, 255, .06); }
+@property --glass-border { syntax: '<color>'; inherits: true; initial-value: rgba(255, 255, 255, .12); }
+@property --glass-tint { syntax: '<color>'; inherits: true; initial-value: rgba(6, 6, 8, .42); }
+
+:root {
+  --bg: #050505;
+  --text: #F2F2F2;
+  --muted: rgba(242, 242, 242, .55);
+
+  --spidey: #E23636;
+  --spidey-2: #3B82F6;
+  --bat: #F5C518;
+  --bat-2: #1C2430;
+
+  /* darker inks for text on the white LIGHT DISSOLVE stage (AA contrast) */
+  --spidey-ink-light: #B3191C;
+  --bat-ink-light: #7A5C00;
+
+  --glass: rgba(255, 255, 255, .06);
+  --glass-border: rgba(255, 255, 255, .12);
+  --glass-tint: rgba(6, 6, 8, .56);
+  --glass-blur: 18px;
+  --radius: 14px;
+
+  --accent: var(--spidey);
+  --accent-ink: var(--spidey);
+
+  --f-head: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-display: clamp(56px, 9vw, 160px);
+  --fs-mono: 10.5px;
+  --track-mono: .18em;
+
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --t-reveal: 1100ms;
+  --t-accent: 600ms;
+
+  --gutter: clamp(16px, 3.2vw, 44px);
+  --hud-inset: clamp(12px, 1.6vw, 22px);
+
+  --split: 50vw;   /* updated every frame by SceneManager */
+  --close-l: 0px;  /* left edge of the visible band (px) */
+  --close-r: 0px;
+
+  transition:
+    --accent var(--t-accent) var(--ease),
+    --accent-ink var(--t-accent) var(--ease),
+    --text var(--t-accent) var(--ease),
+    --muted var(--t-accent) var(--ease),
+    --glass var(--t-accent) var(--ease),
+    --glass-border var(--t-accent) var(--ease),
+    --glass-tint var(--t-accent) var(--ease);
+}
+
+:root[data-hero="bat"] { --accent: var(--bat); --accent-ink: var(--bat); }
+
+/* LIGHT DISSOLVE stage */
+:root.is-light {
+  --text: #111111;
+  --muted: rgba(17, 17, 17, .66);
+  --glass: rgba(255, 255, 255, .55);
+  --glass-border: rgba(17, 17, 17, .14);
+  --glass-tint: rgba(255, 255, 255, .35);
+  --accent-ink: var(--spidey-ink-light);
+}
+:root.is-light[data-hero="bat"] { --accent-ink: var(--bat-ink-light); }

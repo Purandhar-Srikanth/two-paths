@@ -1,0 +1,1951 @@
+[
+  {
+    "id": "sm-1",
+    "hero": "spiderman",
+    "number": 1,
+    "title": "Peter Parker and Uncle Ben",
+    "film": "Spider-Man",
+    "year": 2002,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't know what I'm supposed to do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "You're going to have to figure that out for yourself.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Everything is changing.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "Growing up means learning to take responsibility.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I didn't ask for any of this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "Sometimes life gives us responsibilities we never expected.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-2",
+    "hero": "spiderman",
+    "number": 2,
+    "title": "Peter and Uncle Ben – The Final Conversation",
+    "film": "Spider-Man",
+    "year": 2002,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I should have listened to you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "You have a good heart, Peter. Don't lose it.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I don't know if I can do this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "You are stronger than you think.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-3",
+    "hero": "spiderman",
+    "number": 3,
+    "title": "Peter and Aunt May",
+    "film": "Spider-Man",
+    "year": 2002,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "AUNT MAY",
+        "text": "You're always carrying something on your shoulders.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I'm fine, Aunt May.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "You don't have to pretend with me.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I just don't want to disappoint anyone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "You could never disappoint me by being yourself.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-4",
+    "hero": "spiderman",
+    "number": 4,
+    "title": "Peter and Aunt May – Responsibility",
+    "film": "Spider-Man 2",
+    "year": 2004,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "AUNT MAY",
+        "text": "Sometimes we have to give up the things we want most.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "What if I don't know what I want anymore?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "Then you have to find yourself again.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-5",
+    "hero": "spiderman",
+    "number": 5,
+    "title": "Peter and Harry Osborn",
+    "film": "Spider-Man 2",
+    "year": 2004,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "HARRY",
+        "text": "You were supposed to be my friend.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I am your friend.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "Then why does it feel like you've abandoned me?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Things haven't been easy.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "They haven't been easy for me either.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-6",
+    "hero": "spiderman",
+    "number": 6,
+    "title": "Peter and Doctor Octavius",
+    "film": "Spider-Man 2",
+    "year": 2004,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "You don't have to do this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "OCTAVIUS",
+        "text": "I know what I am doing.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "You're hurting people.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "OCTAVIUS",
+        "text": "Great things always demand sacrifice.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Not when innocent people pay the price.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-7",
+    "hero": "spiderman",
+    "number": 7,
+    "title": "Peter and Aunt May – The Hero",
+    "film": "Spider-Man 2",
+    "year": 2004,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "AUNT MAY",
+        "text": "Everyone needs a hero sometimes.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "What if the hero makes mistakes?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "Then he learns, gets back up and tries again.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-8",
+    "hero": "spiderman",
+    "number": 8,
+    "title": "Peter and Harry",
+    "film": "Spider-Man 3",
+    "year": 2007,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I never wanted things to end this way.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "You took everything from me.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I didn't kill your father.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "You expect me to believe that?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I expect you to remember who we used to be.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-9",
+    "hero": "spiderman",
+    "number": 9,
+    "title": "Peter and Mary Jane",
+    "film": "Spider-Man 3",
+    "year": 2007,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I thought everything was finally going right.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "Life doesn't always work the way we imagine.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I don't want to lose you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "Then stop losing yourself.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-10",
+    "hero": "spiderman",
+    "number": 10,
+    "title": "Peter and Sandman",
+    "film": "Spider-Man 3",
+    "year": 2007,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "You killed someone I loved.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "SANDMAN",
+        "text": "I didn't mean for it to happen.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "That doesn't change what happened.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "SANDMAN",
+        "text": "I know. I just want my daughter to have a better life.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-11",
+    "hero": "spiderman",
+    "number": 11,
+    "title": "Peter and Uncle Ben",
+    "film": "The Amazing Spider-Man",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "UNCLE BEN",
+        "text": "You have a responsibility, Peter.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I didn't ask for this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "Neither did I. But we all have choices.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "What if I make the wrong one?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "UNCLE BEN",
+        "text": "Then you learn from it.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-12",
+    "hero": "spiderman",
+    "number": 12,
+    "title": "Peter and Gwen Stacy",
+    "film": "The Amazing Spider-Man",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "GWEN",
+        "text": "Why do you always disappear?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I have things I need to take care of.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "You can't keep running away from everyone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I'm trying to protect you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "I never asked you to protect me from the truth.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-13",
+    "hero": "spiderman",
+    "number": 13,
+    "title": "Peter and Dr. Connors",
+    "film": "The Amazing Spider-Man",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "You wanted to help people.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "CONNORS",
+        "text": "I still do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Then why are you hurting them?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "CONNORS",
+        "text": "You wouldn't understand.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I understand more than you think.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-14",
+    "hero": "spiderman",
+    "number": 14,
+    "title": "Peter and Gwen",
+    "film": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't know how to balance everything.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "You don't have to be perfect.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I just don't want anything bad to happen to you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "You can't control everything, Peter.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-15",
+    "hero": "spiderman",
+    "number": 15,
+    "title": "Peter and Harry Osborn",
+    "film": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "HARRY",
+        "text": "You're the only person who can help me.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I want to help you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "Then give me what I need.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I can't do that.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HARRY",
+        "text": "Then you were never really my friend.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-16",
+    "hero": "spiderman",
+    "number": 16,
+    "title": "Peter and Gwen – Goodbye",
+    "film": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I promised your father I would stay away.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "You cannot make every decision based on fear.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I don't want to lose you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "Then don't forget to live while you're trying to save everyone else.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-17",
+    "hero": "spiderman",
+    "number": 17,
+    "title": "Peter and Tony Stark",
+    "film": "Captain America: Civil War",
+    "year": 2016,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "TONY",
+        "text": "What do you want to do?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Just help people.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "That's a pretty big responsibility.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I know. I just can't ignore it when someone needs help.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "That's exactly what I was hoping you'd say.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-18",
+    "hero": "spiderman",
+    "number": 18,
+    "title": "Peter and Tony – The Suit",
+    "film": "Spider-Man: Homecoming",
+    "year": 2017,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I can handle this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "You have to prove that first.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I have been trying.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Trying isn't the same as being ready.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-19",
+    "hero": "spiderman",
+    "number": 19,
+    "title": "Peter and Tony – The Ferry",
+    "film": "Spider-Man: Homecoming",
+    "year": 2017,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I was just trying to help.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "And you almost got people killed.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I thought I could handle it.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "You're not ready for this responsibility.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-20",
+    "hero": "spiderman",
+    "number": 20,
+    "title": "Peter and Tony – The Final Test",
+    "film": "Spider-Man: Homecoming",
+    "year": 2017,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't need the suit to be Spider-Man.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Are you sure?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Yes. I know who I am.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-21",
+    "hero": "spiderman",
+    "number": 21,
+    "title": "Peter and Tony – Space",
+    "film": "Avengers: Infinity War",
+    "year": 2018,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "We're in space!",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yes, I noticed.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "This is amazing!",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Focus, kid.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "Right. Sorry.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-22",
+    "hero": "spiderman",
+    "number": 22,
+    "title": "Peter and Tony – The Ending",
+    "film": "Avengers: Infinity War",
+    "year": 2018,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "Mr. Stark, I don't feel so good.",
+        "filmQuote": true
+      },
+      {
+        "speaker": "TONY",
+        "text": "You're going to be okay.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I don't want to go.",
+        "filmQuote": true
+      },
+      {
+        "speaker": "TONY",
+        "text": "I know.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-23",
+    "hero": "spiderman",
+    "number": 23,
+    "title": "Peter and Tony – Reunion",
+    "film": "Avengers: Endgame",
+    "year": 2019,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "Mr. Stark!",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Hey, kid.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I thought you were gone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "I'm glad you're back.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "We did it.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah. We did.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-24",
+    "hero": "spiderman",
+    "number": 24,
+    "title": "Peter and Happy Hogan",
+    "film": "Spider-Man: Far From Home",
+    "year": 2019,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't know if I can be the next Iron Man.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HAPPY",
+        "text": "Nobody expects you to be Tony.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "But everyone expects me to do something.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "HAPPY",
+        "text": "Then do what you do best. Be yourself.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-25",
+    "hero": "spiderman",
+    "number": 25,
+    "title": "Peter and Mysterio",
+    "film": "Spider-Man: Far From Home",
+    "year": 2019,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I trusted you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MYSTERIO",
+        "text": "That's your problem.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "You used everyone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MYSTERIO",
+        "text": "People believe what they want to believe.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-26",
+    "hero": "spiderman",
+    "number": 26,
+    "title": "Peter and MJ",
+    "film": "Spider-Man: Far From Home",
+    "year": 2019,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "MJ",
+        "text": "Are you going to tell me what's really happening?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "It's complicated.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "Everything is complicated with you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I know.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "Then stop keeping me outside your life.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-27",
+    "hero": "spiderman",
+    "number": 27,
+    "title": "Peter and Doctor Strange",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I just wanted everyone to forget what happened.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "STRANGE",
+        "text": "You have no idea what you're asking for.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I know. I just want to fix things.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "STRANGE",
+        "text": "Sometimes fixing one thing breaks something else.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-28",
+    "hero": "spiderman",
+    "number": 28,
+    "title": "Peter and the Other Spider-Men",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "You're both Spider-Man?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 2",
+        "text": "Something like that.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 3",
+        "text": "It's a long story.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "So, do you both have the same problems?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 2",
+        "text": "More than you can imagine.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-29",
+    "hero": "spiderman",
+    "number": 29,
+    "title": "Peter and Aunt May",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't know what to do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "You know what you have to do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I'm scared.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "Being scared doesn't mean you should stop doing what's right.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-30",
+    "hero": "spiderman",
+    "number": 30,
+    "title": "Peter and Aunt May – The Final Moment",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "May?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "Peter...",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I'm sorry.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "AUNT MAY",
+        "text": "I know.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-31",
+    "hero": "spiderman",
+    "number": 31,
+    "title": "Peter and the Other Spider-Men",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I don't want to lose anyone else.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 2",
+        "text": "I know how that feels.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 3",
+        "text": "We all do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "How do you keep going?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 2",
+        "text": "One day at a time.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER 3",
+        "text": "You remember why you started.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-32",
+    "hero": "spiderman",
+    "number": 32,
+    "title": "Peter and MJ – Goodbye",
+    "film": "Spider-Man: No Way Home",
+    "year": 2021,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "PETER",
+        "text": "I promise I'll explain everything someday.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "I hope you do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER",
+        "text": "I love you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MJ",
+        "text": "I know.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-33",
+    "hero": "spiderman",
+    "number": 33,
+    "title": "Miles and His Father",
+    "film": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "JEFFERSON",
+        "text": "I know things haven't been easy for you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "You don't understand me.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "JEFFERSON",
+        "text": "Maybe I don't understand everything, but I am trying.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "I just want to be myself.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "JEFFERSON",
+        "text": "Then be yourself. Don't let anyone decide who you should become.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-34",
+    "hero": "spiderman",
+    "number": 34,
+    "title": "Miles and Peter B. Parker",
+    "film": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "MILES",
+        "text": "I don't think I can do this.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER B. PARKER",
+        "text": "Nobody starts out knowing how to do it.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "What if I fail?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER B. PARKER",
+        "text": "Then you get back up.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "And if I fail again?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER B. PARKER",
+        "text": "You get back up again.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-35",
+    "hero": "spiderman",
+    "number": 35,
+    "title": "Miles and Peter – Taking the Leap",
+    "film": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "MILES",
+        "text": "How do I know I'm ready?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER B. PARKER",
+        "text": "You don't.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "That's not very reassuring.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "PETER B. PARKER",
+        "text": "Sometimes you just have to take the leap.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-36",
+    "hero": "spiderman",
+    "number": 36,
+    "title": "Miles and Gwen",
+    "film": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "MILES",
+        "text": "I thought we were friends.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "We are.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "Then why didn't you tell me the truth?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "GWEN",
+        "text": "I was trying to protect you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "Everyone keeps saying that.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-37",
+    "hero": "spiderman",
+    "number": 37,
+    "title": "Miles and Miguel O'Hara",
+    "film": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "MIGUEL",
+        "text": "You don't understand what you're doing.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "I understand that people need help.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MIGUEL",
+        "text": "You cannot save everyone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "Maybe I should at least try.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "sm-38",
+    "hero": "spiderman",
+    "number": 38,
+    "title": "Miles and His Parents",
+    "film": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "RIO",
+        "text": "You don't have to carry everything alone.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "I just want to make you proud.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "JEFFERSON",
+        "text": "We are already proud of you.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "MILES",
+        "text": "Even when I make mistakes?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "RIO",
+        "text": "Especially when you learn from them.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-bb-1",
+    "hero": "batman",
+    "number": 1,
+    "title": "Bruce Returns to Wayne Manor",
+    "film": "Batman Begins",
+    "year": 2005,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "It's good to be home.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Welcome home, Master Bruce.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Has much changed?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "More than you might imagine, sir.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "And you?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I am still here, Master Bruce.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-bb-2",
+    "hero": "batman",
+    "number": 2,
+    "title": "Bruce's Childhood Fear",
+    "film": "Batman Begins",
+    "year": 2005,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "I was afraid of the bats.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I remember, sir.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I thought I had overcome that fear.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Fear has a way of returning when we least expect it.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Why do we fall?",
+        "filmQuote": true
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "So that we can learn to pick ourselves up.",
+        "filmQuote": true
+      }
+    ]
+  },
+  {
+    "id": "bm-bb-3",
+    "hero": "batman",
+    "number": 3,
+    "title": "Bruce's Search for Justice",
+    "film": "Batman Begins",
+    "year": 2005,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "I want to make a difference.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Then you must decide what kind of difference you wish to make.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I don't want people to suffer the way my parents did.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Then don't let your pain become your only motivation.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-bb-4",
+    "hero": "batman",
+    "number": 4,
+    "title": "The Beginning of Batman",
+    "film": "Batman Begins",
+    "year": 2005,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "People need something to believe in.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And what exactly do you intend to give them?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Something they can fear.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I hope you know what you're getting yourself into, sir.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I sincerely hope so.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-bb-5",
+    "hero": "batman",
+    "number": 5,
+    "title": "Alfred's Concern",
+    "film": "Batman Begins",
+    "year": 2005,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "ALFRED",
+        "text": "You cannot keep doing this forever, Master Bruce.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Someone has to.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And what happens when that someone is no longer able to?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Then someone else will have to take my place.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I was rather hoping you might eventually consider taking care of yourself.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdk-1",
+    "hero": "batman",
+    "number": 1,
+    "title": "Bruce Wants to Retire",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "Perhaps Harvey Dent can be the man Gotham needs.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "You believe he can replace Batman?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "He doesn't need a mask. People can see his face.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And what happens to you?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Perhaps I can finally live a normal life.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I would very much like to see that day, Master Wayne.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdk-2",
+    "hero": "batman",
+    "number": 2,
+    "title": "The Bandit Story",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "What does he want?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Sometimes people aren't interested in money.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Then what motivates him?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Some men just want to watch the world burn.",
+        "filmQuote": true
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "You believe he cannot be reasoned with?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Not everyone can be understood, Master Wayne.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdk-3",
+    "hero": "batman",
+    "number": 3,
+    "title": "Understanding the Joker",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "He has no plan. No rules. Nothing makes sense.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Perhaps you're looking for an explanation that doesn't exist.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Everyone has a reason.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Not necessarily a reason you would understand.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I need to know what he's thinking.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "You may never know, sir.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdk-4",
+    "hero": "batman",
+    "number": 4,
+    "title": "Bruce's Responsibility",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "I have to keep going.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And how long do you intend to carry this burden?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Until Gotham doesn't need me anymore.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I hope you remember that you have a life outside Gotham.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I haven't forgotten.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Sometimes, Master Wayne, I wonder.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdk-5",
+    "hero": "batman",
+    "number": 5,
+    "title": "Bruce and Rachel",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "I thought things would be different.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "They still can be.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Not while I'm Batman.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Then perhaps you should ask yourself what you truly want.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I want Gotham to be safe.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And beyond that?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I don't know.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-1",
+    "hero": "batman",
+    "number": 1,
+    "title": "Bruce's Isolation",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "ALFRED",
+        "text": "You haven't been outside in days, sir.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I have work to do.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "What work? You have withdrawn from the world.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I'm fine, Alfred.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "You may be able to convince yourself, Master Bruce, but you cannot convince me.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-2",
+    "hero": "batman",
+    "number": 2,
+    "title": "Bruce Wants to Become Batman Again",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "Gotham needs me.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Gotham has survived without you for eight years.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "And now it needs me again.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "You are not ready.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I have no choice.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "There is always a choice, sir.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Not this time.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-3",
+    "hero": "batman",
+    "number": 3,
+    "title": "Alfred Questions Bruce",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "ALFRED",
+        "text": "You have spent your entire life fighting.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Someone has to.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "And what happens when the fight is over?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I'll find out when I get there.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I only wish you would think about what comes after.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-4",
+    "hero": "batman",
+    "number": 4,
+    "title": "Alfred's Dream",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "ALFRED",
+        "text": "I had a dream.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "What kind of dream?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I imagined sitting in a café in Florence.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "And what happened?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I imagined seeing you across the street.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Doing what?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Living a normal life. Happy. Free.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "You really think that could happen?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I have always hoped it would, Master Bruce.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-5",
+    "hero": "batman",
+    "number": 5,
+    "title": "Alfred's Farewell",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "BRUCE",
+        "text": "You're leaving?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Yes, Master Wayne.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "After everything we've been through?",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I cannot continue watching you destroy yourself.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Gotham needs Batman.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Gotham needs hope. But I want you to have a life.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I can't stop now.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Then perhaps I must.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "Alfred...",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Goodbye, Master Bruce.",
+        "filmQuote": false
+      }
+    ]
+  },
+  {
+    "id": "bm-tdkr-6",
+    "hero": "batman",
+    "number": 6,
+    "title": "Alfred's Last Hope",
+    "film": "The Dark Knight Rises",
+    "year": 2012,
+    "label": "INSPIRED BY",
+    "lines": [
+      {
+        "speaker": "ALFRED",
+        "text": "I never wanted you to spend your entire life fighting.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I know.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "I wanted you to be happy.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "BRUCE",
+        "text": "I know, Alfred.",
+        "filmQuote": false
+      },
+      {
+        "speaker": "ALFRED",
+        "text": "Then please, find a way to live.",
+        "filmQuote": false
+      }
+    ]
+  }
+]
