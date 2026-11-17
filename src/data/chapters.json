@@ -37,7 +37,15 @@
     ],
     "batman": [
       "bm-bb-5"
-    ]
+    ],
+    "images": {
+      "batman": {
+        "src": "/images/batman-cloud.jpg",
+        "alt": "Bruce Wayne beneath a dark bat-shaped cloud",
+        "position": "50% 62%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "03",
@@ -50,7 +58,15 @@
     ],
     "batman": [
       "bm-tdkr-1"
-    ]
+    ],
+    "images": {
+      "batman": {
+        "src": "/images/batman-suit-shadow.jpg",
+        "alt": "Bruce Wayne in a suit with the cowled figure behind him",
+        "position": "42% 30%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "04",
@@ -64,7 +80,21 @@
     ],
     "batman": [
       "bm-tdk-5"
-    ]
+    ],
+    "images": {
+      "spiderman": {
+        "src": "/images/spiderman-gwen.jpg",
+        "alt": "Spider-Man and Gwen face to face above the city",
+        "position": "46% 30%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
+      "batman": {
+        "src": "/images/batman-rachel.webp",
+        "alt": "Bruce and Rachel talking outside the burned manor",
+        "position": "80% 22%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "05",
@@ -77,7 +107,15 @@
     ],
     "batman": [
       "bm-tdkr-5"
-    ]
+    ],
+    "images": {
+      "batman": {
+        "src": "/images/batman-training.jpg",
+        "alt": "Bruce training with a sword on the ice",
+        "position": "55% 35%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "06",
@@ -117,7 +155,21 @@
     ],
     "batman": [
       "bm-tdk-1"
-    ]
+    ],
+    "images": {
+      "spiderman": {
+        "src": "/images/spiderman-suit.jpg",
+        "alt": "Close-up of the spider emblem on the suit",
+        "position": "50% 40%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
+      "batman": {
+        "src": "/images/batman-armory.jpg",
+        "alt": "Bruce looking at the suit in the armory",
+        "position": "40% 35%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   },
   {
     "id": "08",
@@ -131,6 +183,20 @@
     "batman": [
       "bm-tdkr-4",
       "bm-tdkr-6"
-    ]
+    ],
+    "images": {
+      "spiderman": {
+        "src": "/images/spiderman-miles.png",
+        "alt": "Miles falling through a crowd of spider-people",
+        "position": "50% 30%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
+      "batman": {
+        "src": "/images/batman-trilogy.jpg",
+        "alt": "Collage spanning the three Dark Knight films",
+        "position": "50% 45%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      }
+    }
   }
 ]
