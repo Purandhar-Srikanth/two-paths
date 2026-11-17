@@ -115,7 +115,13 @@
       "Bruce lost her and climbed out of the pit.",
       "Losing her didn't end either of them.",
       "It showed them who they really were."
-    ]
+    ],
+    "image": {
+      "src": "/images/batman-rachel.webp",
+      "alt": "Bruce and Rachel talking outside the burned manor",
+      "position": "55% 30%",
+      "note": "Supplied by site owner — studio image, replace before public launch"
+    }
   },
   "finder": {
     "pill": "ENGAGE // SELECT SIGNAL",

@@ -2,6 +2,7 @@
 import { h, clamp, smooth } from '../lib/dom.js';
 import { splitLines } from '../lib/splitLines.js';
 import { reducedMotion } from '../lib/device.js';
+import { makePhoto } from '../lib/photo.js';
 
 export class GirlInterlude {
   constructor(data, ctx) {
@@ -10,7 +11,10 @@ export class GirlInterlude {
     this.n = data.lines.length;
     this.lines = data.lines.map((t, i) => h('p', { class: 'gi-line', text: t, style: { '--n': i } }));
     this.count = h('span', { class: 'mono gi-count', 'aria-hidden': 'true' });
+    // optional image behind the lines (site.json → interlude.image)
+    this.photo = makePhoto(data.image, 'batman', 'gi-photo');
     this.stage = h('div', { class: 'stage gi-stage' },
+      this.photo,
       h('p', { class: 'mono gi-kicker' }, h('span', { class: 'dot', 'aria-hidden': 'true' }), data.kicker),
       h('div', { class: 'gi-lines' }, this.lines),
       this.count);
@@ -31,7 +35,20 @@ export class GirlInterlude {
   entryOffset() { return 0; }
 
   update(p) {
-    if (reducedMotion) return;
+    if (reducedMotion) { this.photo?.classList.add('is-in'); return; }
+    // the image fades in with the first line and burns away as the interlude ends
+    if (this.photo && this.photo.isConnected) {
+      const show = p > 0.04 && p < 0.94;
+      if (show !== this.photoOn) {
+        if (!show && this.photoOn && p >= 0.94 && !this.ctx.jumping && this.photo.classList.contains('is-loaded')) {
+          this.ctx.ash.burstImage(this.photo.img, { dir: 1 });
+          this.photo.classList.add('is-burnt');
+        }
+        if (show) this.photo.classList.remove('is-burnt');
+        this.photo.classList.toggle('is-in', show);
+        this.photoOn = show;
+      }
+    }
     const i = clamp(Math.floor(((p - 0.05) / 0.88) * this.n), -1, this.n - 1);
     if (i === this.i) return;
     const prev = this.i;
