@@ -4,18 +4,19 @@ import { createSky, createCity, fitToCamera, makeEnv, cloneEnv, lerpEnv } from '
 import { createWeb } from './Web.js';
 import { createEmbers } from './Embers.js';
 import { createSmoke } from './Smoke.js';
+import { createWebLine } from './WebLine.js';
 
 const ENV = {
   hero: { top: '#0d1130', horizon: '#9a3238', glow: '#ff6a3d', glowAmt: 0.85, fog: '#5a2232', fogD: 0.0058, base: '#150d14', win: '#ff9e6e', winAmt: 0.85, rim: '#3B82F6', rimAmt: 0.6,
-    web: 1, knot: 0, smoke: 0.22, embers: 1, ash: 0, webPos: [-6.2, 3.4, -17], webScale: 0.95 },
+    swing: 1, web: 1, knot: 0, smoke: 0.22, embers: 1, ash: 0, webPos: [-6.2, 3.4, -17], webScale: 0.95 },
   A: { top: '#050505', horizon: '#060405', glow: '#E23636', glowAmt: 0, fog: '#050505', fogD: 0.04, base: '#050505', win: '#ffb27a', winAmt: 0, rim: '#3B82F6', rimAmt: 0,
-    web: 0.28, knot: 1, smoke: 1, embers: 1, ash: 0, webPos: [0, 0, -30], webScale: 1.9 },
+    swing: 0, web: 0.28, knot: 1, smoke: 1, embers: 1, ash: 0, webPos: [0, 0, -30], webScale: 1.9 },
   B: { top: '#0b1030', horizon: '#6e2738', glow: '#E23636', glowAmt: 0.55, fog: '#4a1d30', fogD: 0.0078, base: '#140d16', win: '#ff9a6a', winAmt: 0.9, rim: '#3B82F6', rimAmt: 0.8,
-    web: 0, knot: 0, smoke: 0.3, embers: 0.7, ash: 0, webPos: [-7, 4, -17], webScale: 0.9 },
+    swing: 1, web: 0, knot: 0, smoke: 0.3, embers: 0.7, ash: 0, webPos: [-7, 4, -17], webScale: 0.9 },
   C: { top: '#f3f1ec', horizon: '#e6e2db', glow: '#ffffff', glowAmt: 0, fog: '#ebe8e2', fogD: 0.0105, base: '#b9b3aa', win: '#ffffff', winAmt: 0, rim: '#ffffff', rimAmt: 0,
-    web: 0.85, knot: 0, smoke: 0.55, embers: 1, ash: 1, webPos: [2.5, 1.2, -18], webScale: 1.05 },
+    swing: 0, web: 0.85, knot: 0, smoke: 0.55, embers: 1, ash: 1, webPos: [2.5, 1.2, -18], webScale: 1.05 },
   off: { top: '#050505', horizon: '#050505', glow: '#000000', glowAmt: 0, fog: '#050505', fogD: 0.04, base: '#050505', win: '#000000', winAmt: 0, rim: '#000000', rimAmt: 0,
-    web: 0, knot: 0, smoke: 0, embers: 0, ash: 0, webPos: [0, 0, -30], webScale: 1 },
+    swing: 0, web: 0, knot: 0, smoke: 0, embers: 0, ash: 0, webPos: [0, 0, -30], webScale: 1 },
 };
 
 function knotMaterial(color, rim) {
@@ -90,6 +91,9 @@ export class SpiderWorld {
 
     this.embers = createEmbers({ count: Math.round(700 * q), color: '#ff5a3c', seed: 3 });
     this.camera.add(this.embers);
+
+    this.webLine = createWebLine();
+    this.camera.add(this.webLine.mesh);
 
     this.objects = [this.sky, this.city, this.web, this.knot, this.smoke, this.embers];
   }
@@ -180,6 +184,9 @@ export class SpiderWorld {
     mu.uColor.value.set(light ? '#8e8a84' : '#1d191c');
     mu.uGlow.value.set(light ? '#6d6862' : '#E23636');
     this.smoke.visible = mu.uOpacity.value > 0.01;
+
+    // swinging web line over the skyline
+    this.webLine.update(t, s.noSmoke ? 0 : e.swing, this.camera.aspect);
 
     // embers / ash
     const eu = this.embers.material.uniforms;

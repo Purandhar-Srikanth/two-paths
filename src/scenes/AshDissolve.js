@@ -15,8 +15,9 @@ export class AshDissolve {
     this.vx = new Float32Array(MAX); this.vy = new Float32Array(MAX);
     this.age = new Float32Array(MAX); this.delay = new Float32Array(MAX);
     this.life = new Float32Array(MAX); this.size = new Float32Array(MAX);
-    this.col = new Uint8Array(MAX); // palette index
+    this.col = new Uint16Array(MAX); // palette index
     this.palette = [];
+    this.paletteMap = new Map();
     this.t = 0;
     this.off = document.createElement('canvas');
     this.octx = this.off.getContext('2d', { willReadFrequently: true });
@@ -31,8 +32,8 @@ export class AshDissolve {
   }
 
   colorIndex(css) {
-    let i = this.palette.indexOf(css);
-    if (i < 0) { this.palette.push(css); i = this.palette.length - 1; }
+    let i = this.paletteMap.get(css);
+    if (i === undefined) { this.palette.push(css); i = this.palette.length - 1; this.paletteMap.set(css, i); }
     return i;
   }
 
@@ -56,6 +57,48 @@ export class AshDissolve {
       const share = Math.max(40, Math.round(quota * (r.width * r.height) / area));
       this.sampleNode(node, r, share, dir, spread);
     }
+  }
+
+  /** Burn an <img> into ash, keeping its colours (feathered like its circular mask). */
+  burstImage(img, { dir = 1, budget = 4200, spread = 0.7 } = {}) {
+    if (reducedMotion || !img || !img.complete || !img.naturalWidth) return;
+    const r = img.getBoundingClientRect();
+    if (r.width < 2 || r.bottom < 0 || r.top > window.innerHeight) return;
+    const w = Math.min(220, Math.round(r.width)), hgt = Math.round(w * (r.height / r.width));
+    this.off.width = w; this.off.height = hgt;
+    const o = this.octx;
+    o.clearRect(0, 0, w, hgt);
+    // object-fit: cover crop
+    const s = Math.max(w / img.naturalWidth, hgt / img.naturalHeight);
+    const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+    try { o.drawImage(img, (w - dw) / 2, (hgt - dh) / 2, dw, dh); } catch { return; }
+    let data;
+    try { data = o.getImageData(0, 0, w, hgt).data; } catch { return; } // cross-origin image: skip ash
+    const quota = Math.min(Math.round(budget * quality), MAX - this.n);
+    const step = Math.max(1, Math.round(Math.sqrt((w * hgt * 0.6) / Math.max(1, quota))));
+    const sx = r.width / w, sy = r.height / hgt;
+    for (let y = 0; y < hgt; y += step) {
+      for (let x = 0; x < w; x += step) {
+        // follow the radial mask: skip the faded corners
+        const dx = x / w - 0.5, dy = y / hgt - 0.5;
+        const rad = Math.sqrt(dx * dx * 4 + dy * dy * 4);
+        if (rad > 1 || Math.random() < rad * rad * 0.8) continue;
+        const k = (y * w + x) * 4;
+        if (data[k + 3] < 40 || this.n >= MAX) continue;
+        // quantise colour so the palette stays small
+        const q = (v) => (v >> 5) << 5;
+        const i = this.n++;
+        this.x[i] = r.left + x * sx; this.y[i] = r.top + y * sy;
+        this.vx[i] = (Math.random() - 0.5) * 16; this.vy[i] = (Math.random() - 0.5) * 16;
+        this.age[i] = 0;
+        const rel = x / w;
+        this.delay[i] = (dir > 0 ? rel : 1 - rel) * spread + Math.random() * 0.2;
+        this.life[i] = 1.6 + Math.random() * 1.6;
+        this.size[i] = step * sx * (0.8 + Math.random() * 0.5);
+        this.col[i] = this.colorIndex(`rgb(${q(data[k])},${q(data[k + 1])},${q(data[k + 2])})`);
+      }
+    }
+    this.dir = dir;
   }
 
   sampleNode(node, r, share, dir, spread) {

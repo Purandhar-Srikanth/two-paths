@@ -92,6 +92,41 @@ All text lives in `src/data/`. Nothing is hardcoded in the UI.
 
 After editing, the dev server reloads by itself. Run `npm run build` to check that it still builds.
 
+### Image slots (your own pictures)
+
+You can place a picture in each half of any chapter, and in the hero.
+
+1. Put the files in `public/images/`. Portrait (3:4) JPG or WebP works best, around 1200 px tall and under about 300 KB.
+2. Point to them from the data files.
+
+In `chapters.json`, add an `images` field to any chapter:
+
+```json
+"images": {
+  "spiderman": { "src": "/images/ch01-spiderman.jpg", "alt": "Describe the image", "credit": "Photo: you" },
+  "batman":    { "src": "/images/ch01-batman.jpg",    "alt": "Describe the image", "credit": "Photo: you" }
+}
+```
+
+In `site.json`, inside `hero`:
+
+```json
+"images": {
+  "left":  { "src": "/images/hero-left.jpg",  "alt": "..." },
+  "right": { "src": "/images/hero-right.jpg", "alt": "..." }
+}
+```
+
+What happens to each image:
+
+- Its edges are feathered and it gets a rim light in that hero's colours.
+- It sits on the glowing subject of its half.
+- When the chapter's lesson arrives, it burns into ash in its own colours.
+- In hero images, the pictures slide out with their halves.
+- A missing file simply hides its slot.
+
+**Only use images you made yourself or have permission to use.** Movie stills, posters and official character art belong to the studios, and publishing them on a public site can get it taken down.
+
 ---
 
 ## How it works
@@ -109,6 +144,9 @@ src/
   scenes/Searchlight.js    volumetric cone + lit cloud deck (plain circle) + lens subject
   scenes/Smoke.js          fbm noise smoke peeling sideways off the subject
   scenes/Embers.js         rising embers that become drifting ash on the white stage
+  scenes/WebLine.js        a single web line that shoots, swings across the skyline and releases
+  scenes/SmokeSweep.js     a dark smoke ribbon that sweeps through the searchlight beam
+  lib/photo.js             optional image slots (your own pictures)
   scenes/AshDissolve.js    samples text pixels into particles and scatters them with curl noise
   scenes/common.js         sky dome, instanced city with procedural windows
   sections/                Preloader, Hero, Chapter, GirlInterlude, Finder, Archive, Epilogue, Footer

@@ -5,6 +5,7 @@ import { createRain } from './Rain.js';
 import { createSearchlight, createLens } from './Searchlight.js';
 import { createEmbers } from './Embers.js';
 import { createSmoke } from './Smoke.js';
+import { createSmokeSweep } from './SmokeSweep.js';
 
 const ENV = {
   hero: { top: '#0a0f18', horizon: '#34414f', glow: '#8aa0b8', glowAmt: 0.3, fog: '#2a3442', fogD: 0.0066, base: '#0a0f16', win: '#F5C518', winAmt: 0.7, rim: '#6f8db0', rimAmt: 0.4,
@@ -58,6 +59,9 @@ export class BatWorld {
 
     this.dust = createEmbers({ count: Math.round(420 * q), color: '#9db4cc', seed: 9 });
     this.camera.add(this.dust);
+
+    this.sweep = createSmokeSweep();
+    this.camera.add(this.sweep.mesh);
   }
 
   setAspect(a, px) {
@@ -65,6 +69,8 @@ export class BatWorld {
     this.camera.updateProjectionMatrix();
     fitToCamera(this.smoke, this.camera, 11, 1.02);
     this.smoke.material.uniforms.uAspect.value = a;
+    fitToCamera(this.sweep.mesh, this.camera, 16, 1.02);
+    this.sweep.setAspect(a);
     this.splash.material.uniforms.uPx.value = px;
     this.dust.material.uniforms.uPx.value = px;
   }
@@ -101,6 +107,9 @@ export class BatWorld {
     this.search.update(t, p * 0.8, e.light, this.camera);
     this.search.clouds.material.uniforms.uOpacity.value = e.clouds;
     this.search.group.visible = e.clouds > 0.01 || e.light > 0.01;
+
+    // smoke ribbon sweeping through the beam (only while the searchlight is on)
+    this.sweep.update(t, s.noSmoke ? 0 : e.light * 0.9);
 
     // subject
     this.lens.update(t, e.lens, s.mouse || { x: 0, y: 0 });

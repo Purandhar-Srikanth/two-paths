@@ -7,6 +7,7 @@ import { h, clamp, smooth } from '../lib/dom.js';
 import { splitLines } from '../lib/splitLines.js';
 import { byId, labelOf, site } from '../lib/data.js';
 import { reducedMotion, isStacked } from '../lib/device.js';
+import { makePhoto } from '../lib/photo.js';
 
 const T_TITLE = 0.12, D0 = 0.15, D1 = 0.8, L0 = 0.84;
 const HERO_KEY = { spiderman: 'spidey', batman: 'bat' };
@@ -79,7 +80,13 @@ export class Chapter {
       h('p', { class: 'mono ch-lesson-kicker fade', text: `${ui.lessonKicker} // ${ch.id}` }),
       this.lessonText);
 
-    this.stage = h('div', { class: 'stage ch-stage' }, this.head, this.card, this.labS, this.labB, this.feedWrap, this.lesson);
+    // --- optional user-supplied images, one per half, sitting on the subject
+    this.photos = [
+      makePhoto(ch.images?.spiderman, 'spiderman', 'ch-photo'),
+      makePhoto(ch.images?.batman, 'batman', 'ch-photo'),
+    ].filter(Boolean);
+
+    this.stage = h('div', { class: 'stage ch-stage' }, this.photos, this.head, this.card, this.labS, this.labB, this.feedWrap, this.lesson);
     this.el = h('section', {
       class: `chapter mood-${ch.scene}`, id: idBase, 'aria-labelledby': `${idBase}-title`,
       dataset: { navTitle: `CH ${ch.id} — ${ch.title}` },
@@ -103,6 +110,7 @@ export class Chapter {
       [this.head, this.lesson, ...this.bubbles].forEach((n) => this.io.observe(n));
       this.head.classList.add('is-in');
       this.bubbles.forEach((b) => b.classList.add('is-in'));
+      this.photos.forEach((ph) => ph.classList.add('is-in'));
     }
   }
 
@@ -113,6 +121,8 @@ export class Chapter {
     this.p = p;
     const ctx = this.ctx;
     const near = this.top - (ctx.lenis ? ctx.lenis.scroll : window.scrollY) < window.innerHeight * 0.35;
+    const showPhotos = near && p > 0.04 && p <= L0;
+    if (showPhotos !== this.state.photos) { this.state.photos = showPhotos; this.photos.forEach((ph) => ph.classList.toggle('is-in', showPhotos)); }
 
     // ---- title: reveal, then burn to ash on the way in
     const wantTitle = near && p < T_TITLE;
@@ -146,6 +156,12 @@ export class Chapter {
     const wantLesson = p > L0;
     if (wantLesson !== this.state.lesson) {
       this.state.lesson = wantLesson;
+      // images burn into ash as the lesson arrives, and come back if you scroll up
+      for (const ph of this.photos) {
+        if (!ph.isConnected) continue;
+        if (wantLesson && !ctx.jumping && ph.classList.contains('is-loaded')) ctx.ash.burstImage(ph.img, { dir: ph.dataset.hero === 'batman' ? 1 : -1 });
+        ph.classList.toggle('is-burnt', wantLesson);
+      }
       this.el.classList.toggle('is-lesson', wantLesson);
       this.lesson.classList.toggle('is-in', wantLesson);
     }

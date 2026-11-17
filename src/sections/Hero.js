@@ -3,6 +3,7 @@
 import { h, clamp, smooth } from '../lib/dom.js';
 import { splitLines } from '../lib/splitLines.js';
 import { reducedMotion, isStacked } from '../lib/device.js';
+import { makePhoto } from '../lib/photo.js';
 
 export class Hero {
   constructor(data, ctx) {
@@ -19,7 +20,12 @@ export class Hero {
       h('span', { class: 'mono kicker', text: d.kicker }),
       h('span', { class: 'hero-side-name', text: d.name }),
       h('span', { class: 'mono cap', text: d.caption }));
-    this.stage = h('div', { class: 'stage hero-stage' }, this.copy, side(data.left, 'left'), side(data.right, 'right'));
+    // optional user-supplied images, one in each half (see README → Image slots)
+    this.photos = [
+      makePhoto(data.images?.left, 'spiderman', 'hero-photo'),
+      makePhoto(data.images?.right, 'batman', 'hero-photo'),
+    ].filter(Boolean);
+    this.stage = h('div', { class: 'stage hero-stage' }, this.photos, this.copy, side(data.left, 'left'), side(data.right, 'right'));
     this.el = h('section', { class: 'hero', id: 'hero', 'aria-labelledby': 'hero-title' }, this.stage);
     this.title.id = 'hero-title';
   }
@@ -29,11 +35,18 @@ export class Hero {
     splitLines(this.l2, { startIndex: +this.l1.dataset.lines || 1 });
   }
 
-  intro() { this.el.classList.add('is-in'); }
+  intro() { this.el.classList.add('is-in'); this.photos.forEach((ph) => ph.classList.add('is-in')); }
 
   update(p) {
     this.p = p;
     const out = smooth(0.08, 0.6, p);
+    // photos ride out with their halves as the split opens
+    const slide = smooth(0.35, 0.95, p);
+    for (const ph of this.photos) {
+      const dir = ph.dataset.hero === 'batman' ? 1 : -1;
+      ph.style.transform = `translate3d(${dir * slide * 50}vw, 0, 0)`;
+      ph.style.opacity = String(1 - slide);
+    }
     this.copy.style.transform = `translate3d(0, ${-out * 12}vh, 0)`;
     this.copy.style.opacity = String(1 - out);
     this.copy.style.visibility = out > 0.99 ? 'hidden' : '';
