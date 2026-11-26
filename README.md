@@ -1,12 +1,39 @@
 # TWO PATHS — Power & Fear
 
 A cinematic, scroll-driven fan tribute to Spider-Man and Batman (Nolan's Dark Knight trilogy).
-Every visual is generated in code (Three.js, GLSL, canvas 2D, SVG, CSS). There are no images, models
-or paid assets, and no character, logo or emblem is drawn. Each hero is shown only through his world:
-webs, skylines, rain, a searchlight, smoke and embers.
+Eight chapters set the two heroes side by side through the conversations that shaped them, ending
+in an archive of 54 conversations.
 
-> Fan tribute. Not affiliated with Marvel, Sony, DC or Warner Bros.
-> Conversations are inspired by the films. Characters belong to their owners.
+**Live site:** _coming soon — add the Vercel URL here after the first deploy_
+
+> Unofficial fan tribute. Spider-Man and Batman are trademarks of Marvel/Sony and DC/Warner Bros.
+> This site is not affiliated with them. Images belong to their respective owners.
+
+## Tech stack
+
+- [Vite](https://vite.dev) for the dev server and build
+- [three.js](https://threejs.org) and GLSL shaders for the two worlds (web, skyline, rain, searchlight, smoke, embers)
+- [GSAP](https://gsap.com) and [Lenis](https://lenis.darkroom.engineering) for scroll-driven animation and smooth scrolling
+- Canvas 2D for the ash dissolve, plain CSS for layout and the HUD
+- Hosted on [Vercel](https://vercel.com) (`vercel.json` is included)
+
+The effects are generated in code. The pictures in `public/images/` were supplied by the site owner
+(see [Images and licence](#images-and-licence)).
+
+## Folder structure
+
+```
+index.html            page shell, meta tags and link-preview (Open Graph) tags
+public/
+  images/             chapter, hero and interlude pictures (WebP)
+  og-image.png        1200x630 link-preview image (drawn in code)
+  favicon.svg
+src/
+  data/               ALL text and image settings: chapters.json, conversations.json, site.json
+  sections/           Preloader, Hero, Chapter, GirlInterlude, Finder, Archive, Epilogue, Footer
+  scenes/             the WebGL worlds and effects
+  styles/             CSS
+```
 
 ---
 
@@ -96,15 +123,15 @@ After editing, the dev server reloads by itself. Run `npm run build` to check th
 
 You can place a picture in each half of any chapter, and in the hero.
 
-1. Put the files in `public/images/`. Portrait (3:4) JPG or WebP works best, around 1200 px tall and under about 300 KB.
+1. Put the files in `public/images/`. Use WebP, ideally under 300 KB. Portrait (3:4) suits the default slot.
 2. Point to them from the data files.
 
 In `chapters.json`, add an `images` field to any chapter:
 
 ```json
 "images": {
-  "spiderman": { "src": "/images/ch01-spiderman.jpg", "alt": "Describe the image", "credit": "Photo: you" },
-  "batman":    { "src": "/images/ch01-batman.jpg",    "alt": "Describe the image", "credit": "Photo: you" }
+  "spiderman": { "src": "/images/ch01-spiderman.webp", "alt": "Describe the image", "credit": "Photo: you" },
+  "batman":    { "src": "/images/ch01-batman.webp",    "alt": "Describe the image", "credit": "Photo: you" }
 }
 ```
 
@@ -112,8 +139,8 @@ In `site.json`, inside `hero`:
 
 ```json
 "images": {
-  "left":  { "src": "/images/hero-left.jpg",  "alt": "..." },
-  "right": { "src": "/images/hero-right.jpg", "alt": "..." }
+  "left":  { "src": "/images/hero-left.webp",  "alt": "..." },
+  "right": { "src": "/images/hero-right.webp", "alt": "..." }
 }
 ```
 
@@ -124,6 +151,8 @@ What happens to each image:
 - When the chapter's lesson arrives, it burns into ash in its own colours.
 - In hero images, the pictures slide out with their halves.
 - A missing file simply hides its slot.
+- `"position": "60% 35%"` sets the focal point of the crop (like CSS `object-position`).
+- `"shape": "wide"` gives the slot a 4:3 frame with an oval fade, for images with two subjects (chapter 03 uses it).
 
 **Only use images you made yourself or have permission to use.** Movie stills, posters and official character art belong to the studios, and publishing them on a public site can get it taken down.
 
@@ -196,19 +225,15 @@ The same two worlds are reused for every chapter. Each one smoothly blends to th
 ### 1. Put the project on GitHub
 
 1. Create a free account at https://github.com if you don't have one.
-2. Click **New repository**, name it `two-paths` and leave it empty (no README). Then click **Create repository**.
-3. In this project folder, run the following. Replace `YOUR-NAME` with your GitHub username.
+2. Click **New repository**, name it `two-paths`, choose **Private** and leave it empty (no README). Keep it private while it contains studio images.
+3. In this project folder (already a git repository), run the following. Replace `YOUR-NAME` with your GitHub username.
 
 ```bash
-git init
-git add .
-git commit -m "TWO PATHS — first version"
-git branch -M main
 git remote add origin https://github.com/YOUR-NAME/two-paths.git
 git push -u origin main
 ```
 
-`node_modules/` and `dist/` are already in `.gitignore`, so they won't be uploaded.
+`node_modules/`, `dist/`, `.env*`, `.vercel/` and `image-originals/` are in `.gitignore`, so they won't be uploaded.
 
 ### 2. Deploy on Vercel (Hobby plan, free)
 
@@ -243,4 +268,16 @@ Pull requests and other branches get their own preview URLs.
 
 - **Libraries (all free and open source):** [three.js](https://threejs.org), [GSAP](https://gsap.com), [Lenis](https://lenis.darkroom.engineering) and [simplex-noise](https://github.com/jwagner/simplex-noise.js).
 - **Fonts:** Inter, Inter Tight and JetBrains Mono, from Google Fonts.
-- **Visuals:** everything visual is procedural and lives in this repository.
+- **Effects:** the skylines, web, rain, searchlight, smoke, embers and ash are procedural and live in this repository.
+
+## Images and licence
+
+The **code** is released under the [MIT licence](LICENSE).
+
+The licence does **not** cover the images in `public/images/`, the film quotes, or the characters.
+Those belong to their respective owners. Most of the current pictures are studio stills or official
+art. Replace them with images you made or have permission to use before making the site or the
+repository public, or the site can be taken down.
+
+> Unofficial fan tribute. Spider-Man and Batman are trademarks of Marvel/Sony and DC/Warner Bros.
+> This site is not affiliated with them. Images belong to their respective owners.

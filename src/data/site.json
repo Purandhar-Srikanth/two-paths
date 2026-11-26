@@ -240,10 +240,11 @@
       }
     ],
     "disclaimer": [
-      "Fan tribute. Not affiliated with Marvel, Sony, DC or Warner Bros.",
-      "Conversations are inspired by the films. Characters belong to their owners."
+      "Unofficial fan tribute. Spider-Man and Batman are trademarks of Marvel/Sony and DC/Warner Bros.",
+      "This site is not affiliated with them. Images belong to their respective owners.",
+      "Conversations are inspired by the films."
     ],
     "top": "BACK TO TOP ↑",
-    "credit": "Every visual on this page is generated in code."
+    "credit": "Effects are generated in code. Code © TWO PATHS, MIT licence."
   }
 }
