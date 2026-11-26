@@ -39,6 +39,12 @@
       "bm-bb-5"
     ],
     "images": {
+      "spiderman": {
+        "src": "/images/spiderman-perch.jpg",
+        "alt": "Spider-Man crouched alone on a rooftop chimney in the smoke",
+        "position": "60% 35%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
       "batman": {
         "src": "/images/batman-cloud.webp",
         "alt": "Bruce Wayne beneath a dark bat-shaped cloud",
@@ -60,6 +66,12 @@
       "bm-tdkr-1"
     ],
     "images": {
+      "spiderman": {
+        "src": "/images/spiderman-black-suit.jpg",
+        "alt": "Spider-Man in the black suit, his red-suited self in the reflection",
+        "position": "52% 45%",
+        "note": "Supplied by site owner — studio image, replace before public launch"
+      },
       "batman": {
         "src": "/images/batman-suit-shadow.webp",
         "alt": "Bruce Wayne in a suit with the cowled figure behind him",
@@ -109,6 +121,11 @@
       "bm-tdkr-5"
     ],
     "images": {
+      "spiderman": {
+        "src": "/images/spiderman-web.jpg",
+        "alt": "A glowing spider at the centre of its web",
+        "position": "50% 50%"
+      },
       "batman": {
         "src": "/images/batman-training.png",
         "alt": "Bruce training with a sword on the ice",
