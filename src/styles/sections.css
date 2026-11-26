@@ -30,6 +30,12 @@
 .photo-spiderman .photo-rim { background: radial-gradient(90% 70% at 0% 30%, rgba(226, 54, 54, .85), transparent 60%), linear-gradient(to top, rgba(59, 130, 246, .35), transparent 50%); }
 .photo-batman .photo-rim { background: radial-gradient(90% 70% at 100% 25%, rgba(245, 197, 24, .7), transparent 60%), linear-gradient(to top, rgba(28, 36, 48, .8), transparent 55%); }
 .photo-credit { position: absolute; left: 50%; bottom: -1.8em; translate: -50% 0; white-space: nowrap; color: var(--muted); font-size: 9px; }
+/* "shape": "wide" — a landscape slot with an oval fade, for images with two subjects */
+.photo-wide { width: min(44vw, 64vh); aspect-ratio: 4 / 3; }
+.photo-wide .photo-frame {
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 68%, rgba(0, 0, 0, .55) 86%, transparent 100%);
+          mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 68%, rgba(0, 0, 0, .55) 86%, transparent 100%);
+}
 .mood-C .photo img { filter: grayscale(.85) contrast(1.05); }
 .hero-photo { width: min(34vw, 62vh); }
 /* interlude: one wide, soft image centred behind the lines */
@@ -46,6 +52,7 @@ html.is-stacked .gi-photo { left: 50%; top: 50%; width: 92vw; }
 .gi-lines { position: relative; z-index: 1; }
 .hero-photo.is-in.is-loaded { opacity: .62; }
 html.is-stacked .photo { left: 50%; width: min(52vw, 34vh); top: calc(var(--split) / 2); }
+html.is-stacked .photo-wide { width: min(84vw, 44vh); }
 html.is-stacked .photo-batman { top: calc(var(--split) + (100% - var(--split)) / 2); }
 .chapter.is-static .photo { position: relative; left: auto; top: auto; translate: none; justify-self: center; opacity: 1; scale: 1; }
 

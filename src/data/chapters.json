@@ -69,7 +69,8 @@
       "spiderman": {
         "src": "/images/spiderman-black-suit.jpg",
         "alt": "Spider-Man in the black suit, his red-suited self in the reflection",
-        "position": "52% 45%",
+        "position": "84% 40%",
+        "shape": "wide",
         "note": "Supplied by site owner — studio image, replace before public launch"
       },
       "batman": {
