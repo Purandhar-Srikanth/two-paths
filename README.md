@@ -4,7 +4,7 @@ A cinematic, scroll-driven fan tribute to Spider-Man and Batman (Nolan's Dark Kn
 Eight chapters set the two heroes side by side through the conversations that shaped them, ending
 in an archive of 54 conversations.
 
-**Live site:** _coming soon — add the Vercel URL here after the first deploy_
+**Live site:** https://two-paths-pi.vercel.app
 
 > Unofficial fan tribute. Spider-Man and Batman are trademarks of Marvel/Sony and DC/Warner Bros.
 > This site is not affiliated with them. Images belong to their respective owners.
