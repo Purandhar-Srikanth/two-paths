@@ -17,7 +17,7 @@ Hero (site.json -> hero):
   }
 
 Tips
-- Portrait images (3:4) look best. JPG or WebP, ~1200px tall, under ~300 KB each.
+- Use WebP, under ~300 KB each. Portrait (3:4) suits the default slot; add "shape": "wide" for two-subject images.
 - The edges are feathered automatically and the image burns into ash at the lesson.
 - If a file is missing, its slot simply hides.
 

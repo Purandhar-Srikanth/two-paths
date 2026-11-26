@@ -19,7 +19,7 @@
         "note": "Supplied by site owner — studio image, replace before public launch"
       },
       "batman": {
-        "src": "/images/batman-begins.png",
+        "src": "/images/batman-begins.webp",
         "alt": "Batman in silhouette against a stormy amber sky",
         "position": "84% 45%",
         "note": "Supplied by site owner — studio image, replace before public launch"
@@ -40,7 +40,7 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-perch.jpg",
+        "src": "/images/spiderman-perch.webp",
         "alt": "Spider-Man crouched alone on a rooftop chimney in the smoke",
         "position": "60% 35%",
         "note": "Supplied by site owner — studio image, replace before public launch"
@@ -67,7 +67,7 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-black-suit.jpg",
+        "src": "/images/spiderman-black-suit.webp",
         "alt": "Spider-Man in the black suit, his red-suited self in the reflection",
         "position": "84% 40%",
         "shape": "wide",
@@ -96,7 +96,7 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-gwen.jpg",
+        "src": "/images/spiderman-gwen.webp",
         "alt": "Spider-Man and Gwen face to face above the city",
         "position": "46% 30%",
         "note": "Supplied by site owner — studio image, replace before public launch"
@@ -123,12 +123,12 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-web.jpg",
+        "src": "/images/spiderman-web.webp",
         "alt": "A glowing spider at the centre of its web",
         "position": "50% 50%"
       },
       "batman": {
-        "src": "/images/batman-training.png",
+        "src": "/images/batman-training.webp",
         "alt": "Bruce training with a sword on the ice",
         "position": "55% 35%",
         "note": "Supplied by site owner — studio image, replace before public launch"
@@ -176,7 +176,7 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-suit.jpg",
+        "src": "/images/spiderman-suit.webp",
         "alt": "Close-up of the spider emblem on the suit",
         "position": "50% 40%",
         "note": "Supplied by site owner — studio image, replace before public launch"
@@ -204,13 +204,13 @@
     ],
     "images": {
       "spiderman": {
-        "src": "/images/spiderman-miles.png",
+        "src": "/images/spiderman-miles.webp",
         "alt": "Miles falling through a crowd of spider-people",
         "position": "50% 30%",
         "note": "Supplied by site owner — studio image, replace before public launch"
       },
       "batman": {
-        "src": "/images/batman-trilogy.jpg",
+        "src": "/images/batman-trilogy.webp",
         "alt": "Collage spanning the three Dark Knight films",
         "position": "50% 45%",
         "note": "Supplied by site owner — studio image, replace before public launch"

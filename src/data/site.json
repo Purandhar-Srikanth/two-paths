@@ -75,13 +75,13 @@
     },
     "images": {
       "left": {
-        "src": "/images/spiderman-glow.png",
+        "src": "/images/spiderman-glow.webp",
         "alt": "Spider-Man glowing in blue smoke",
         "position": "50% 40%",
         "note": "Supplied by site owner — studio image, replace before public launch"
       },
       "right": {
-        "src": "/images/batman-red.png",
+        "src": "/images/batman-red.webp",
         "alt": "Batman in profile against a red sky, cape flowing",
         "position": "6% 55%",
         "note": "Supplied by site owner — studio image, replace before public launch"
